@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "0.7.0",
- "apk": "https://github.com/YN-TGS/SetoTV/releases/download/v0.7.0/SetoTV-0.7.0.apk",
- "notas": "Desde esta versión la tele ya no se actualiza sola: cuando haya una nueva, en Opciones aparece «Actualización disponible». Además, si la tele se desenchufa mientras guarda los canales, ya no se queda sin canales.",
- "sha256": "c11530540b53cc576428884898225d382982095b0293314e10de34ed8d38b5bf"
+ "versionCode": 12,
+ "versionName": "0.7.1",
+ "apk": "https://github.com/YN-TGS/SetoTV/releases/download/v0.7.1/SetoTV-0.7.1.apk",
+ "notas": "Mega vuelve a abrir con su señal oficial (cambiaron la dirección de su token).",
+ "sha256": "46c9f600d19447f25c9b382fef90fc73566c4707f3a1e1bb7b40cb8edc8d8db2"
 }
