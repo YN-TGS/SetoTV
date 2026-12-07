@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://raw.githubusercontent.com/YN-TGS/SetoTV/main/setotv.xml" x-tvg-url="https://raw.githubusercontent.com/YN-TGS/SetoTV/main/setotv.xml"
 #EXTINF:-1 tvg-id="TVN.cl" tvg-name="TVN" tvg-chno="7" tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Nacionales",TVN
 http://15.204.246.24:8080/TVNHD/index.m3u8
 #EXTINF:-1 tvg-id="Mega.cl" tvg-name="Mega" tvg-chno="9" tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Nacionales",Mega
